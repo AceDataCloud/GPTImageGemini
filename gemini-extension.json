@@ -1,6 +1,6 @@
 {
   "name": "gpt-image-by-ace-data-cloud",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "GPT Image image generation and editing via Ace Data Cloud, with native Token setup and same-task results. Independent integration, not an official service product.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
@@ -24,5 +24,6 @@
       "envVar": "ACEDATACLOUD_GPT_IMAGE_TOKEN",
       "sensitive": true
     }
-  ]
+  ],
+  "migratedTo": "https://github.com/AceDataCloud/OpenAIMCP"
 }
